@@ -1,39 +1,35 @@
 # ReelCut
 
-ReelCut is a video editor that runs inside a browser tab. You load a clip from disk, split it on the timeline, switch off the parts you do not want, crop it to the shape a platform expects, correct picture and sound, and render a WebM file you can download straight away.
+A video editor that works in the browser and starts from what is said: delete a word in the transcript and the picture and sound go with it. One press turns a raw recording into a vertical clip with captions, and a full timeline is there when you need it.
 
-Nothing is uploaded and nothing is stored. The site is a static Next.js export served by GitHub Pages, and the footage reaches the player through a blob URL that exists only in your tab.
+**Live site:** https://reelcut.dawidolko.pl · **Editor:** https://reelcut.dawidolko.pl/editor/
 
-**Live site:** https://reelcut.dawidolko.pl
+There is no backend, no account and no upload. Decoding, editing and encoding happen on your device.
+
+![The editor with a film on several tracks](https://raw.githubusercontent.com/dawidolko/ReelCut-Platform/main/docs/screenshots/editor.webp)
 
 ## Features
 
-- Several clips on one timeline, rendered into a single file; each clip gets its own tint.
-- Non-destructive cutting: a split stores numbers, a piece can be switched off and brought back, or deleted.
-- Render in the browser: canvas frames go through `captureStream()` into `MediaRecorder` and come out as WebM (VP9 or VP8, whichever the browser can record), audio included.
-- Crops for 9:16, 4:5, square or wide at 480p, 720p or 1080p, taken from the centre of the frame.
-- Brightness, contrast, saturation, playback speed, volume and a caption in three styles, previewed live.
-- Zoomable timeline, keyboard transport (space, arrows), light and dark themes.
-- English at `/`, Polish at `/pl/`.
-- Installable as a PWA (service worker in `public/sw.js`) and an accessibility panel on every page.
+- **Edit by text:** search, correct, delete and bring back words; hesitations, repeats and pauses are marked in Polish and English
+- **Make a clip:** tidy the speech, reduce noise, level to -14 LUFS, frame for a phone, add captions, all undoable
+- **Clips from a long recording,** each with the reasons it was picked
+- **Timeline** with video, overlay, text, voice and music tracks, keyframes, transitions and speed ramps
+- **Picture:** colour wheels, eleven looks, green screen, automatic reframing
+- **Captions:** eighteen styles, SRT and WebVTT in and out
+- **Recording** of voice, camera and screen
+- **Export** to MP4, WebM, GIF, PNG, M4A and WAV, in a queue
+- Seventeen guides in English and Polish, light and dark themes, works offline after a visit
 
 ## Tech stack
 
-| Package | Version (package.json) |
-| --- | --- |
-| Next.js | 16.4.2 (App Router, `output: 'export'`) |
-| React / React DOM | 19.2.8 |
-| TypeScript | ^5.7.2 |
-| Tailwind CSS | ^4.3.3 (via `@tailwindcss/postcss`) |
-
-There are no runtime dependencies beyond Next.js and React; video work uses browser APIs (`URL.createObjectURL`, `canvas.captureStream`, `HTMLVideoElement.captureStream`, `MediaRecorder`).
+Next.js 16 (static export), React 19, TypeScript 5, WebGL, WebCodecs, Web Audio, IndexedDB, mp4-muxer, webm-muxer and gifenc.
 
 ## Pages
 
 - [[Getting Started|Getting-Started]]
-- [[Architecture]]
-- [[Deployment]]
-- [[FAQ]]
-- [[Support]]
+- [[Architecture|Architecture]]
+- [[Deployment|Deployment]]
+- [[FAQ|FAQ]]
+- [[Support|Support]]
 
-License: MIT, see [LICENSE](https://github.com/dawidolko/ReelCut-Platform/blob/main/LICENSE).
+Licence: [MIT](https://github.com/dawidolko/ReelCut-Platform/blob/main/LICENSE)
