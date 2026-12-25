@@ -31,3 +31,5 @@ On your own:
 2. For a quick result press **Make a clip**.
 3. To cut by words, open **Transcript** and paste the text, or open an SRT or VTT file.
 4. Press **Export** and choose the format.
+
+![The home page in the light theme](https://raw.githubusercontent.com/dawidolko/ReelCut-Platform/main/docs/screenshots/home.webp)

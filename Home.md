@@ -1,5 +1,7 @@
 # ReelCut
 
+![ReelCut: a picture of the project above a band with its logo, its name and reelcut.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/ReelCut-Platform/images/banner.jpg)
+
 A video editor that works in the browser and starts from what is said: delete a word in the transcript and the picture and sound go with it. One press turns a raw recording into a vertical clip with captions, and a full timeline is there when you need it.
 
 **Live site:** https://reelcut.dawidolko.pl · **Editor:** https://reelcut.dawidolko.pl/editor/
@@ -21,6 +23,12 @@ There is no backend, no account and no upload. Decoding, editing and encoding ha
 - **Three sample projects** to try it on: the launch of Artemis II, a film trailer and a presenter in front of a green cloth
 - **Export** to MP4, WebM, GIF, PNG, M4A and WAV, in a queue
 - Seventeen guides in English and Polish, light and dark themes, works offline after a visit
+
+![Selected words in the transcript next to the picture](https://raw.githubusercontent.com/dawidolko/ReelCut-Platform/main/docs/screenshots/words.webp)
+
+![Suggested clips with their reasons](https://raw.githubusercontent.com/dawidolko/ReelCut-Platform/main/docs/screenshots/clips.webp)
+
+![A presenter keyed out of green and placed on a plain yellow ground](https://raw.githubusercontent.com/dawidolko/ReelCut-Platform/main/docs/screenshots/greenscreen.webp)
 
 ## Tech stack
 
