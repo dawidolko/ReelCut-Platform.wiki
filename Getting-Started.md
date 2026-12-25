@@ -23,7 +23,11 @@ npm run dev        # http://localhost:3000
 
 ## First film
 
-1. Open the editor and choose **Open the sample project**, or import your own file.
+The quickest way in is the [tutorial](https://reelcut.dawidolko.pl/editor/?tour=1). It opens from the empty editor, the menu and the home page, and leads through seven steps on a real project.
+
+On your own:
+
+1. Open the editor and pick one of the three samples, or import your own file.
 2. For a quick result press **Make a clip**.
 3. To cut by words, open **Transcript** and paste the text, or open an SRT or VTT file.
 4. Press **Export** and choose the format.

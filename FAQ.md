@@ -20,3 +20,6 @@ Version 2 was tested in Chromium. Safari and Firefox have not been tested for it
 
 **Do projects from the first version open?**
 Yes, on the new tracks.
+
+**Where do the sample recordings come from?**
+The launch is public footage of NASA. The trailer is cut from Tears of Steel by the Blender Foundation (CC BY 3.0), with music by Kevin MacLeod (CC BY 4.0). The page with the [sources](https://reelcut.dawidolko.pl/credits/) names every file and says what was changed.

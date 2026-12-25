@@ -17,12 +17,18 @@ There is no backend, no account and no upload. Decoding, editing and encoding ha
 - **Picture:** colour wheels, eleven looks, green screen, automatic reframing
 - **Captions:** eighteen styles, SRT and WebVTT in and out
 - **Recording** of voice, camera and screen
+- **Tutorial** inside the editor: seven steps on a real project, each ticked when it has really been done
+- **Three sample projects** to try it on: the launch of Artemis II, a film trailer and a presenter in front of a green cloth
 - **Export** to MP4, WebM, GIF, PNG, M4A and WAV, in a queue
 - Seventeen guides in English and Polish, light and dark themes, works offline after a visit
 
 ## Tech stack
 
 Next.js 16 (static export), React 19, TypeScript 5, WebGL, WebCodecs, Web Audio, IndexedDB, mp4-muxer, webm-muxer and gifenc.
+
+## Releases
+
+What changed in each version is in the [changelog](https://github.com/dawidolko/ReelCut-Platform/blob/main/CHANGELOG.md) and on the [releases page](https://github.com/dawidolko/ReelCut-Platform/releases).
 
 ## Pages
 
